@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Trattoria Aurora — Cozinha italiana contemporânea, massas artesanais e vinhos selecionados. Reserve sua mesa.">
+  <title>Trattoria Aurora | Restaurante Italiano</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">Trattoria <span>Aurora</span></a>
+      <nav class="nav" id="nav">
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#cardapio">Cardápio</a>
+        <a href="#chef">Chef</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#eventos">Eventos</a>
+        <a href="#reserva">Reservas</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <a href="#reserva" class="btn btn--gold header__cta">Reservar mesa</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero__overlay"></div>
+      <div class="hero__content container">
+        <p class="hero__eyebrow">Desde 2008 · Vila Madalena, São Paulo</p>
+        <h1 class="hero__title">O sabor da <em>Itália</em>,<br>com alma brasileira</h1>
+        <p class="hero__text">Massas frescas feitas diariamente, forno a lenha e uma carta de vinhos com mais de 80 rótulos. Uma experiência para todos os sentidos.</p>
+        <div class="hero__actions">
+          <a href="#reserva" class="btn btn--gold">Reservar mesa</a>
+          <a href="#cardapio" class="btn btn--ghost">Ver cardápio</a>
+        </div>
+        <div class="hero__badges">
+          <div class="badge-item">
+            <span class="badge-item__icon">★</span>
+            <div>
+              <strong>4,9</strong>
+              <span>Google · 2.400+ avaliações</span>
+            </div>
+          </div>
+          <div class="badge-item">
+            <span class="badge-item__icon">🍷</span>
+            <div>
+              <strong>Sommelier</strong>
+              <span>Carta premiada Guia Descorchados</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="destaques">
+      <div class="container destaques__grid">
+        <article class="destaque reveal">
+          <span class="destaque__num">01</span>
+          <h3>Massa artesanal</h3>
+          <p>Fabricação própria todos os dias — ovos caipiras e farinha italiana 00.</p>
+        </article>
+        <article class="destaque reveal">
+          <span class="destaque__num">02</span>
+          <h3>Forno a lenha</h3>
+          <p>Pizzas e pães com crosta crocante e miolo macio, assados a 450°C.</p>
+        </article>
+        <article class="destaque reveal">
+          <span class="destaque__num">03</span>
+          <h3>Produtos locais</h3>
+          <p>Parceria com produtores orgânicos da região de Atibaia e Serra da Mantiqueira.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section sobre" id="sobre">
+      <div class="container">
+        <div class="sobre__grid">
+          <div class="sobre__images reveal">
+            <div class="sobre__img sobre__img--1"></div>
+            <div class="sobre__img sobre__img--2"></div>
+          </div>
+          <div class="sobre__text reveal">
+            <span class="label">Nossa história</span>
+            <h2 class="title">Uma casa onde cada prato conta uma <em>história</em></h2>
+            <p>A Trattoria Aurora nasceu do sonho do chef Marco Bellini de trazer à São Paulo a autenticidade das trattorias de Bologna, com o calor e os ingredientes do Brasil.</p>
+            <p>Em um ambiente acolhedor de tijolo aparente, luz baixa e música italiana ao vivo às quintas, servimos almoço executivo, jantares românticos e celebrações em família.</p>
+            <div class="sobre__info">
+              <div>
+                <strong>120</strong>
+                <span>Lugares</span>
+              </div>
+              <div>
+                <strong>3</strong>
+                <span>Salões privativos</span>
+              </div>
+              <div>
+                <strong>17</strong>
+                <span>Anos de história</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section prato-dia">
+      <div class="container prato-dia__inner reveal">
+        <div class="prato-dia__img"></div>
+        <div class="prato-dia__content">
+          <span class="label label--light">Sugestão do chef</span>
+          <h2 class="title title--light">Risoto de funghi porcini</h2>
+          <p>Arborio cremoso, mix de cogumelos frescos, parmigiano reggiano 24 meses e truffle oil. Acompanha taça de Pinot Nero.</p>
+          <div class="prato-dia__price">
+            <span class="price">R$ 89</span>
+            <span class="price-note">Prato + taça de vinho</span>
+          </div>
+          <a href="#reserva" class="btn btn--gold">Reservar para hoje</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cardapio" id="cardapio">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="label">Cardápio</span>
+          <h2 class="title">Sabores da nossa <em>cozinha</em></h2>
+          <p class="subtitle">Ingredientes frescos, receitas da nonna e apresentação contemporânea. Valores sujeitos a alteração.</p>
+        </div>
+
+        <div class="cardapio-nav reveal" id="cardapioNav">
+          <button class="cardapio-tab active" data-cat="entradas">Entradas</button>
+          <button class="cardapio-tab" data-cat="massas">Massas</button>
+          <button class="cardapio-tab" data-cat="principais">Pratos principais</button>
+          <button class="cardapio-tab" data-cat="pizzas">Pizzas</button>
+          <button class="cardapio-tab" data-cat="sobremesas">Sobremesas</button>
+          <button class="cardapio-tab" data-cat="bebidas">Bebidas</button>
+        </div>
+
+        <div class="cardapio-list reveal" id="cardapioList">
+          <!-- Preenchido via JS -->
+        </div>
+
+        <div class="cardapio-footer reveal">
+          <p>🌱 Opções vegetarianas e sem glúten disponíveis — informe seu garçom.</p>
+          <p>Taxa de serviço de 10% · Não aceitamos cartão de outras bandeiras além das listadas na recepção.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section chef" id="chef">
+      <div class="container chef__grid">
+        <div class="chef__photo reveal"></div>
+        <div class="chef__content reveal">
+          <span class="label">Chef executivo</span>
+          <h2 class="title">Marco <em>Bellini</em></h2>
+          <p class="chef__role">Formado em Alma (Itália) · 20 anos de experiência</p>
+          <p>Marco cresceu em uma família de produtores de azeite na Toscana. Depois de passar por restaurantes estrelados em Milão e Roma, estabeleceu-se no Brasil em 2008 para fundar a Aurora.</p>
+          <blockquote class="chef__quote">
+            "Cozinhar é abraçar. Cada prato que sai da nossa cozinha carrega o cuidado que teríamos com a nossa própria família."
+          </blockquote>
+          <div class="chef__awards">
+            <span>🏆 Prêmio Veja Comer & Beber 2024</span>
+            <span>📖 Destaque Guia São Paulo</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section galeria" id="galeria">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="label">Ambiente</span>
+          <h2 class="title">Conheça nosso <em>espaço</em></h2>
+        </div>
+        <div class="galeria-grid reveal">
+          <div class="galeria-item galeria-item--wide"><div class="galeria-img galeria-img--1"></div></div>
+          <div class="galeria-item"><div class="galeria-img galeria-img--2"></div></div>
+          <div class="galeria-item"><div class="galeria-img galeria-img--3"></div></div>
+          <div class="galeria-item"><div class="galeria-img galeria-img--4"></div></div>
+          <div class="galeria-item galeria-item--wide"><div class="galeria-img galeria-img--5"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section horarios">
+      <div class="container horarios__grid reveal">
+        <div class="horarios__card">
+          <h3>Horário de funcionamento</h3>
+          <ul>
+            <li><span>Segunda</span> <strong>Fechado</strong></li>
+            <li><span>Terça a Quinta</span> <strong>12h – 15h · 19h – 23h</strong></li>
+            <li><span>Sexta e Sábado</span> <strong>12h – 00h</strong></li>
+            <li><span>Domingo</span> <strong>12h – 22h</strong></li>
+          </ul>
+          <p class="horarios__note">Último pedido 30 min antes do fechamento.</p>
+        </div>
+        <div class="horarios__card horarios__card--accent">
+          <h3>Almoço executivo</h3>
+          <p class="horarios__price">R$ 59,90</p>
+          <p>Entrada + prato do dia + sobremesa + água. De terça a sexta, das 12h às 15h.</p>
+          <a href="#reserva" class="btn btn--dark">Reservar almoço</a>
+        </div>
+        <div class="horarios__card">
+          <h3>Delivery & retirada</h3>
+          <p>Pedidos pelo iFood e Rappi. Retirada no balcão com 10% de desconto.</p>
+          <div class="delivery-links">
+            <a href="#" class="delivery-btn">iFood</a>
+            <a href="#" class="delivery-btn">Rappi</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section eventos" id="eventos">
+      <div class="container">
+        <div class="eventos__grid">
+          <div class="eventos__content reveal">
+            <span class="label">Eventos</span>
+            <h2 class="title">Celebre conosco</h2>
+            <p>Aniversários, jantares corporativos, pedidos de casamento e confraternizações. Temos salões privativos para 12 a 40 pessoas.</p>
+            <ul class="eventos__list">
+              <li>Menu personalizado e degustação prévia</li>
+              <li>Decoração e bolo sob consulta</li>
+              <li>Open bar de vinhos e espumantes</li>
+              <li>Música ao vivo (mediante agendamento)</li>
+            </ul>
+            <a href="#contato" class="btn btn--gold">Solicitar orçamento</a>
+          </div>
+          <div class="eventos__visual reveal">
+            <div class="eventos__img"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section depoimentos">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="label">Avaliações</span>
+          <h2 class="title">O que dizem nossos <em>clientes</em></h2>
+        </div>
+        <div class="depoimentos-grid reveal">
+          <blockquote class="depoimento">
+            <div class="depoimento__stars">★★★★★</div>
+            <p>"A melhor carbonara que já comi fora da Itália. Ambiente íntimo e atendimento impecável."</p>
+            <footer>— Fernanda M.</footer>
+          </blockquote>
+          <blockquote class="depoimento">
+            <div class="depoimento__stars">★★★★★</div>
+            <p>"Fiz meu aniversário no salão privativo. Equipe organizou tudo, inclusive surpresa no final."</p>
+            <footer>— Ricardo T.</footer>
+          </blockquote>
+          <blockquote class="depoimento">
+            <div class="depoimento__stars">★★★★★</div>
+            <p>"Carta de vinhos excelente. O sommelier indicou o harmonização perfeita com o cordeiro."</p>
+            <footer>— Ana Paula S.</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reserva" id="reserva">
+      <div class="container reserva__grid">
+        <div class="reserva__info reveal">
+          <span class="label">Reservas</span>
+          <h2 class="title">Garanta sua <em>mesa</em></h2>
+          <p>Reservas confirmadas por WhatsApp em até 1 hora. Para grupos acima de 8 pessoas, ligue diretamente.</p>
+          <ul class="reserva__tips">
+            <li>Cancelamento gratuito até 4h antes</li>
+            <li>Área externa climatizada (coberta)</li>
+            <li>Cadeirão e menu kids disponíveis</li>
+            <li>Estacionamento conveniado na rua ao lado</li>
+          </ul>
+          <a href="https://wa.me/5511987654321" class="btn btn--whatsapp" target="_blank" rel="noopener">
+            WhatsApp (11) 98765-4321
+          </a>
+        </div>
+        <form class="reserva__form reveal" id="reservaForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="resNome">Nome</label>
+              <input type="text" id="resNome" required placeholder="Seu nome">
+            </div>
+            <div class="form-group">
+              <label for="resTel">Telefone</label>
+              <input type="tel" id="resTel" required placeholder="(11) 99999-9999">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="resData">Data</label>
+              <input type="date" id="resData" required>
+            </div>
+            <div class="form-group">
+              <label for="resHora">Horário</label>
+              <select id="resHora" required>
+                <option value="">Selecione</option>
+                <option value="12:00">12:00</option>
+                <option value="12:30">12:30</option>
+                <option value="13:00">13:00</option>
+                <option value="13:30">13:30</option>
+                <option value="19:00">19:00</option>
+                <option value="19:30">19:30</option>
+                <option value="20:00">20:00</option>
+                <option value="20:30">20:30</option>
+                <option value="21:00">21:00</option>
+                <option value="21:30">21:30</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="resPessoas">Pessoas</label>
+              <select id="resPessoas" required>
+                <option value="2">2 pessoas</option>
+                <option value="3">3 pessoas</option>
+                <option value="4">4 pessoas</option>
+                <option value="5">5 pessoas</option>
+                <option value="6">6 pessoas</option>
+                <option value="7">7 pessoas</option>
+                <option value="8">8 pessoas</option>
+                <option value="9+">9 ou mais</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="resOcasiao">Ocasião</label>
+              <select id="resOcasiao">
+                <option value="jantar">Jantar</option>
+                <option value="almoco">Almoço</option>
+                <option value="aniversario">Aniversário</option>
+                <option value="romantico">Jantar romântico</option>
+                <option value="negocios">Negócios</option>
+                <option value="outro">Outro</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="resObs">Observações</label>
+            <textarea id="resObs" rows="2" placeholder="Alergias, preferência de mesa, cadeirão..."></textarea>
+          </div>
+          <button type="submit" class="btn btn--gold btn--block">Confirmar reserva</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section contato" id="contato">
+      <div class="container contato__grid">
+        <div class="contato__info reveal">
+          <span class="label">Contato</span>
+          <h2 class="title">Venha nos <em>visitar</em></h2>
+          <address>
+            <p><strong>Endereço</strong><br>Rua Harmonia, 456 — Vila Madalena<br>São Paulo — SP · CEP 05435-000</p>
+            <p><strong>Telefone</strong><br><a href="tel:+551132221234">(11) 3222-1234</a></p>
+            <p><strong>E-mail</strong><br><a href="mailto:reservas@trattoriaaurora.com.br">reservas@trattoriaaurora.com.br</a></p>
+          </address>
+          <div class="contato__social">
+            <a href="#" aria-label="Instagram">Instagram</a>
+            <a href="#" aria-label="Facebook">Facebook</a>
+          </div>
+        </div>
+        <div class="mapa reveal">
+          <iframe
+            title="Localização Trattoria Aurora"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.2!2d-46.69!3d-23.55!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjPCsDMzJzAwLjAiUyA0NsKwNDEnMjQuMCJX!5e0!3m2!1spt-BR!2sbr!4v1"
+            loading="lazy"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#" class="logo">Trattoria <span>Aurora</span></a>
+      <p>© 2026 Trattoria Aurora. Todos os direitos reservados.</p>
+      <div class="footer__links">
+        <a href="#">Privacidade</a>
+        <a href="#">Trabalhe conosco</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
